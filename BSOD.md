@@ -1,5 +1,8 @@
 # BSOD
 BSOD is a screen that appears when ~~smtn bad happens on ur pc lol~~ your PC runs into a serious unrecoverable problem.
+
+
+The error screen's code is in [**ntoskrnl.exe**](file:///C:/Windows/System32/ntoskrnl.exe) file.
 ## Gallery
 ![BSoD_in_Windows_1 0](https://github.com/user-attachments/assets/19ad1446-00a6-489e-be9c-0ddbe009e78d)
 
